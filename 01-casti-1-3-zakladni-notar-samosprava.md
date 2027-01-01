@@ -957,7 +957,7 @@ Argumenty proti:
 - diskriminace na základě věku ve smyslu antidiskriminačního zákona č. 198/2009 Sb. a směrnice Rady 2000/78/ES o rovném zacházení v zaměstnání,
 - nepřiměřený zásah do svobody volby povolání (čl. 26 LZPS).
 
-**Ústavní soud** se k věkové hranici notářů přímo nález Pl. ÚS k notářům v plné šíři nevydal; existují však paralelní judikatury k jiným právnickým profesím (např. soudcům — Pl. ÚS 38/95, kde Ústavní soud akceptoval věkovou hranici jako legitimní omezení). Soudní dvůr EU se vyjadřoval k věkovým limitům v právnických profesích (např. C-411/05 *Palacios de la Villa*, C-341/08 *Petersen* — věková hranice u zubařů); zpravidla je akceptoval, pokud sledují legitimní cíl (mezigenerační prostupnost, uvolňování míst) a jsou přiměřené.
+**Ústavní soud** se k věkové hranici notářů přímo nález Pl. ÚS k notářům v plné šíři nevydal; existují však paralelní judikatury k jiným právnickým profesím (např. soudcům [DOPLNIT ověřenou sp. zn.]). Soudní dvůr EU se vyjadřoval k věkovým limitům v právnických profesích (např. C-411/05 *Palacios de la Villa*, C-341/08 *Petersen* — věková hranice u zubařů); zpravidla je akceptoval, pokud sledují legitimní cíl (mezigenerační prostupnost, uvolňování míst) a jsou přiměřené.
 
 #### Trestní odsouzení (písm. f)
 
@@ -990,7 +990,7 @@ Tato úprava brání tomu, aby drobné administrativní zmeškání (zapomenutí
 - *Komentované ustanovení:* § 11 NotŘ — taxativní katalog důvodů obligatorního odvolání ("ministr odvolá").
 - *Související ustanovení téhož zákona:* § 9 odst. 1 písm. d) (pojištění), § 10 (pozastavení), § 41 (kárná komise — zdravotní nezpůsobilost dle písm. i), § 29 (upozornění komory).
 - *Související předpisy:* § 99 z. č. 6/2002 Sb. (věková hranice soudců — analogie); z. č. 198/2009 Sb. a směrnice 2000/78/ES (diskriminace podle věku).
-- *Judikatura:* Pl. ÚS 38/95 (věková hranice soudců akceptována); SDEU C-411/05 Palacios de la Villa, C-341/08 Petersen (věkové limity legitimní při přiměřenosti).
+- *Judikatura:* SDEU C-411/05 Palacios de la Villa, C-341/08 Petersen (věkové limity legitimní při přiměřenosti).
 
 **4. Subsumpce.** Věkový důvod (písm. c) je **objektivní a obligatorní** — notář je odvolán k 31. prosinci roku, v němž dosáhne 70 let, bez možnosti individuální výjimky, bez ohledu na kondici. U pojištění jde o trojfázový mechanismus (písm. g): zánik pojištění → upozornění komory s lhůtou → marné uplynutí lhůty → odvolání. Obě hypotézy jsou v daném případě naplněny.
 
