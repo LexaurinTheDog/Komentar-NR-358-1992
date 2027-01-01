@@ -2196,7 +2196,7 @@ Tato struktura **kopíruje soudní soustavu** a je inspirována podobnými model
 - vystoupit z komory bez současné rezignace z funkce notáře,
 - volit si komoru — určuje ji **sídlo** notářského úřadu.
 
-Povinné členství v profesní komoře bylo opakovaně předmětem **ústavněprávních diskusí** (právo nesdružovat se dle čl. 20 odst. 2 LZPS — *„Nikdo nesmí být nucen ke sdružování..."*). Ústavní soud opakovaně (např. ve vztahu k advokátní komoře — Pl. ÚS 22/96) judikoval, že povinné členství v **veřejnoprávní samosprávné korporaci** vykonávající **veřejnou moc** (regulace stavu, kárná pravomoc) je ústavně přípustné — neboť komora není „sdružením" v soukromoprávním smyslu čl. 20 LZPS, ale veřejnoprávní korporací zřízenou zákonem.
+Povinné členství v profesní komoře bylo opakovaně předmětem **ústavněprávních diskusí** (právo nesdružovat se dle čl. 20 odst. 2 LZPS — *„Nikdo nesmí být nucen ke sdružování..."*). Ústavní soud podle převažujícího výkladu dovodil [NEOVĚŘENO – judikatura k tvrzení nedohledána], že povinné členství v **veřejnoprávní samosprávné korporaci** vykonávající **veřejnou moc** (regulace stavu, kárná pravomoc) je ústavně přípustné — neboť komora není „sdružením" v soukromoprávním smyslu čl. 20 LZPS, ale veřejnoprávní korporací zřízenou zákonem.
 
 #### Právní subjektivita a financování (odst. 5)
 
@@ -2217,7 +2217,7 @@ Notářské komory **nedostávají dotace ze státního rozpočtu** — financov
 - *Komentované ustanovení:* § 29 NotŘ — zřízení komory v obvodu každého krajského soudu a městského soudu v Praze (odst. 1–3); komora sdružuje všechny notáře se sídlem v obvodu, členství vzniká jmenováním a zaniká odvoláním nebo smrtí (odst. 4); komora je právnickou osobou financovanou z povinných členských příspěvků (odst. 5).
 - *Související ustanovení téhož zákona:* § 8 (jmenování notáře a určení sídla), § 11 (odvolání), § 12 (sídlo notáře), § 31 odst. 3 písm. h (stanovení výše příspěvků kolegiem).
 - *Související předpisy:* čl. 20 odst. 2 Listiny (svoboda sdružování / právo nesdružovat se), čl. 26 Listiny (právo podnikat a regulace profesí zákonem).
-- *Judikatura:* Pl. ÚS 22/96 a navazující — povinné členství ve veřejnoprávní samosprávné korporaci vykonávající veřejnou moc je ústavně přípustné; taková komora není „sdružením" ve smyslu čl. 20 Listiny.
+- *Judikatura:* povinné členství ve veřejnoprávní samosprávné korporaci vykonávající veřejnou moc je ústavně přípustné; taková komora není „sdružením" ve smyslu čl. 20 Listiny. [NEOVĚŘENO – judikatura k tvrzení nedohledána]
 
 **4. Subsumpce.** § 29 odst. 4 stanoví **povinné členství ex lege**: notář se stává členem jmenováním a komoru určuje **sídlo** notářského úřadu (P. patří do brněnské komory, nemá volbu). § 29 odst. 5 zakládá **povinnost platit členské příspěvky** ve výši dle kolegia (§ 31 odst. 3 písm. h). Námitka protiústavnosti naráží na to, že notářská komora je **veřejnoprávní korporací** zřízenou zákonem vykonávající veřejnou moc (regulace stavu, kárná pravomoc), a nikoli soukromoprávním sdružením, na něž dopadá čl. 20 odst. 2 Listiny.
 
@@ -2227,7 +2227,7 @@ Notářské komory **nedostávají dotace ze státního rozpočtu** — financov
 
 #### G. Protiargumenty a rizika
 
-- *„Povinné členství porušuje právo nesdružovat se (čl. 20 Listiny)."* — Neobstojí: Ústavní soud opakovaně (Pl. ÚS 22/96) uznal ústavnost povinného členství ve veřejnoprávní profesní korporaci; ta není soukromoprávním sdružením.
+- *„Povinné členství porušuje právo nesdružovat se (čl. 20 Listiny)."* — Neobstojí: převažující výklad uznává [NEOVĚŘENO – judikatura k tvrzení nedohledána] ústavnost povinného členství ve veřejnoprávní profesní korporaci; ta není soukromoprávním sdružením.
 - *„Notář si může komoru vybrat."* — Neobstojí: příslušnost určuje sídlo notářského úřadu (§ 29 odst. 1–4 ve spojení s § 8, § 12).
 - Slabé místo: přezkoumatelná je toliko zákonnost stanovení a výše příspěvků (§ 31 odst. 3 písm. h), nikoli sama povinnost členství.
 
