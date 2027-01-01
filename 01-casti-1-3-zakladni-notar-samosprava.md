@@ -957,7 +957,7 @@ Argumenty proti:
 - diskriminace na základě věku ve smyslu antidiskriminačního zákona č. 198/2009 Sb. a směrnice Rady 2000/78/ES o rovném zacházení v zaměstnání,
 - nepřiměřený zásah do svobody volby povolání (čl. 26 LZPS).
 
-**Ústavní soud** se k věkové hranici notářů přímo nález Pl. ÚS k notářům v plné šíři nevydal; existují však paralelní judikatury k jiným právnickým profesím (např. soudcům [DOPLNIT ověřenou sp. zn.]). Soudní dvůr EU se vyjadřoval k věkovým limitům v právnických profesích (např. C-411/05 *Palacios de la Villa*, C-341/08 *Petersen* — věková hranice u zubařů); zpravidla je akceptoval, pokud sledují legitimní cíl (mezigenerační prostupnost, uvolňování míst) a jsou přiměřené.
+**Ústavní soud** se k věkové hranici notářů přímo nález Pl. ÚS k notářům v plné šíři nevydal. Soudní dvůr EU se vyjadřoval k věkovým limitům v právnických profesích (např. C-411/05 *Palacios de la Villa*, C-341/08 *Petersen* — věková hranice u zubařů); zpravidla je akceptoval, pokud sledují legitimní cíl (mezigenerační prostupnost, uvolňování míst) a jsou přiměřené.
 
 #### Trestní odsouzení (písm. f)
 
